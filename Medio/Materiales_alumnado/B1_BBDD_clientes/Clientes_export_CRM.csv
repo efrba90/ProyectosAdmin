@@ -1,0 +1,56 @@
+﻿id_crm;razon_social;nif;persona_contacto;email;telefono;cp;poblacion;sector;fecha_alta
+CL001;Restaurant Pistó, SL;B90000000;Mireia Ficticiao Puig;mireia.cl001@example.com;977.96.11.68;43480;Vila-seca;Industria;2020-01-21
+CL002;Ferreteria Riu Ficticio, SL;B 90000137;Sílvia Ficticia Soler;silvia.cl002@example.com;977 190 122;43001;Tarragona;Hostelería;2023-09-09
+CL004;Forn Sol i Mar, SL;B-90000411;Pilar Ficticia Roca;pilar.cl004@example.com;977.15.19.98;43500;Tortosa;Servicios profesionales;2019-07-10
+CL005;Bodega Far;B90000548;Sergi Ficticiao Ros;sergi.cl005@example.com;977 666 950;43201;Reus;Educación;2025-05-27
+CL006;Hotel Vinya Vella, SL;b90000685;David Ficticia Vidal;david.cl006@example.com;977.49.04.87;43500;Tortosa;Educación;2025-02-21
+CL007;Fusteria Riu Ficticio, SL;B 90000822;Toni Ficticiao Serra;toni.cl007@example.com;+34977813451;43001;Tarragona;Industria;2023-10-18
+CL009;Forn Tres Pins;B-90001096;Sergi Ficticiao Ferrer;sergi.cl009example.com;+34977864878;43870;Amposta;Hostelería;2022-03-25
+CL011;Floristeria Semàfor, SL;B-90001370;Ferran Ficticiao Ferrer;ferran.cl011@example.com;+34977456644;43001;Tarragona;Salud;2022-12-05
+CL013;Floristeria Ponent, SL;B 90001644;Núria Ficticiao Martí;nuria.cl013@example.com;977 778 563;43500;Tortosa;Industria;2023-12-31
+CL014;Hotel Ponent, SCP;B-90001781;Ferran Ficticia Soler;ferran.cl014@example.com;977.58.41.22;43480;Vila-seca;Comercio;2020-11-19
+CL016;Perruqueria Tisores, SL;B 90002055;Núria Ficticia Serra;nuria.cl016@example.com;977521154;43800;Valls;Industria;2022-02-12
+CL018;Forn Pistó, SL;b90002329;David Ficticia Vidal;david.cl018@example.com;977 790 504;43005;Tarragona;Servicios profesionales;2019-02-19
+CL020;Bodega El Cargol, SCP;B90002603;Pilar Ficticia Ros;pilar.cl020@example.com;977 824 035;43870;Amposta;Transporte;2024-10-12
+CL021;Neteges Sol i Mar, SL;B 90002740;Arnau Ficticiao Serra;arnau.cl021@example.com;977 917 857;43500;Tortosa;Transporte;2025-04-09
+CL022;Clínica Gessamí, SL;B 90002877;Rosa Ficticia Vidal;rosa.cl022@example.com;+34977170619;43500;Tortosa;Servicios profesionales;2023-12-10
+CL023;Botiga Gat Groc, SL;B 90003014;Toni Ficticiao Puig;toni.cl023@example.con;977.10.02.44;43850;Cambrils;Industria;2020-09-11
+CL025;Taller Sol i Mar, SCP;b90003288;Xavier Ficticiao Serra;xavier.cl025@example.com;977 228 809;43840;Salou;Educación;2024-06-22
+CL026;Llibreria Gessamí, SL;b90003425;Sergi Ficticia Ros;sergi.cl026@example.com;977207151;43800;Valls;Salud;2022-11-04
+CL028;Bodega Arc, SCP;b90003699;Judit Ficticia Puig;judit.cl028@example.com;+34977830015;43001;Tarragona;Transporte;2021-12-05
+CL029;Farmàcia El Cargol, SL;B90003836;Xavier Ficticiao Ferrer;xavier.cl029@example.com;+34977767357;43201;Reus;Servicios profesionales;2021-03-10
+CL030;Forn Medusa, SL;b90003973;Arnau Ficticia Vidal;arnau.cl030@example.com;+34977642783;43480;Vila-seca;Hostelería;2022-12-27
+CL031;Acadèmia Nova Ona, SCP;B-90004110;Albert Ficticiao Vidal;albert.cl031@example.com;977 826 161;43840;Salou;Industria;2022-11-11
+CL033;Assessoria La Barca, SL;B90004384;Albert Ficticiao Serra;albert.cl033@example.com;977.78.46.97;43204;Reus;Comercio;2019-12-14
+CL037;Ferreteria Pistó, SL;B 90004932;Oriol Ficticiao Soler;oriol.cl037@example.com;977.11.49.34;43700;El Vendrell;Transporte;2020-02-25
+CL039;Hotel Creu Verda, SCP;b90005206;Judit Ficticiao Martí;judit.cl039@example.com;977.67.07.95;43204;Reus;Hostelería;2020-06-20
+CL040;Gestoria Arc;B-90005343;Marta Ficticia Ros;marta.cl040@example.com;+34977657658;43850;Cambrils;Servicios profesionales;2024-11-14
+CL041;Farmàcia Nova Ona, SL;B90005480;Judit Ficticiao Soler;judit.cl041@example.com;977.91.37.35;43800;Valls;Transporte;2020-09-05
+CL042;Botiga Pistó, SL;B-90005617;Toni Ficticia Soler;toni.cl042@example.com;+34977441817;43800;Valls;Salud;2024-10-24
+CL043;Farmàcia Vinya Vella, SL;b90005754;Quim Ficticiao Soler;quim.cl043@example.com;977 360 565;43800;Valls;Servicios profesionales;2022-02-08
+CL044;Gestoria Serrallo;B90005891;Sílvia Ficticia Soler;silvia.cl044@example.com;+34977896910;43005;Tarragona;Educación;2023-12-21
+CL045;Restaurant Brillantor, SL;b90006028;Toni Ficticiao Martí;toni.cl045@example.com;977.57.43.18;43700;El Vendrell;Industria;2024-12-24
+CL048;Fusteria Balanç, SL;B 90006439;Sergi Ficticia Ros;sergi.cl048@example.com;977.85.09.06;43500;Tortosa;Salud;2023-02-08
+CL049;Taller Bona Vista, SL;B 90006576;Marta Ficticiao Puig;marta.cl049@example.com;+34977517602;43201;Reus;Hostelería;2020-10-28
+CL051;Restaurant Tres Pins, SCP;B90006850;Laura Ficticiao Serra;laura.cl051@example.com;977 561 853;43850;Cambrils;Salud;2019-03-16
+CL052;Perruqueria La Barca, SCP;B90006987;Toni Ficticia Puig;toni.cl052@example.com;977.21.83.31;43700;El Vendrell;Transporte;2021-07-25
+CL053;Clínica Tres Pins, SL;B 90007124;Elena Ficticiao Ros;elena.cl053@example.com;977.38.35.83;43840;Salou;Transporte;2020-06-14
+CL054;Autoescola Far, SCP;B90007261;Eva Ficticia Roca;eva.cl054@example.com;977256623;43500;Tortosa;Industria;2024-10-09
+CL055;Transports Gessamí, SCP;B 90007398;Núria Ficticiao Soler;nuria.cl055@example.com;977.93.84.28;43850;Cambrils;Salud;2021-01-20
+CL056;Autoescola Moll, SL;B 90007535;Elena Ficticia Puig;elena.cl056@example.com;977 940 568;43005;Tarragona;Comercio;2019-12-10
+CL060;Farmàcia Serrallo;B90008083;Sergi Ficticia Ros;sergi.cl060@example.com;977 383 663;43204;Reus;Comercio;2019-03-16
+CL061;Òptica Punt i Seguit, SL;b90008220;Laura Ficticiao Serra;laura.cl061@example.com;977 357 613;43001;Tarragona;Hostelería;2020-03-11
+CL062;Autoescola Llevant;B90008357;Oriol Ficticia Martí;oriol.cl062@example.com;977.82.11.49;43800;Valls;Servicios profesionales;2021-07-29
+CL064;Acadèmia Tres Pins, SCP;B90008631;Arnau Ficticia Roca;arnau.cl064@example.com;977271176;43500;Tortosa;Educación;2019-12-13
+CL066;Llibreria Cim;B90008905;Elena Ficticia Soler;elena.cl066@example.com;977 376 030;43201;Reus;Comercio;2022-09-09
+CL067;Bodega La Barca, SCP;b90009042;Marc Ficticiao Vidal;marc.cl067@example.com;977473905;43204;Reus;Servicios profesionales;2019-01-05
+CL068;Restaurant Tisores, SCP;B-90009179;Albert Ficticia Vidal;albert.cl068@example.com;977 360 234;43005;Tarragona;Industria;2019-01-21
+CL069;Fusteria Bona Vista;B-90009316;Carmen Ficticiao Soler;carmen.cl069@example.com;977.51.31.16;43005;Tarragona;Educación;2022-05-12
+CL070;Hotel Sol i Mar, SL;B90009453;Núria Ficticia Roca;nuria.cl070@example.com;977901438;43204;Reus;Comercio;2024-07-17
+CL071;Taller Mirador, SL;B90009590;Mireia Ficticiao Soler;mireia.cl071@example.com;+34977964925;43870;Amposta;Transporte;2024-10-02
+CL073;Ferreteria Gat Groc;b90009864;Eva Ficticiao Soler;eva.cl073@example.com;977.75.82.61;43480;Vila-seca;Educación;2024-12-16
+CL074;Forn Gessamí;B-90010001;Laura Ficticia Puig;laura.cl074@example.com;977 884 613;43840;Salou;Industria;2025-01-01
+CL076;Forn Miracle;B90010275;Pau Ficticia Serra;pau.cl076@example.com;977986603;43204;Reus;Hostelería;2019-11-11
+CL078;Restaurant Bona Vista, SCP;B-90010549;Arnau Ficticia Ros;arnau.cl078@example.com;977.11.30.74;43500;Tortosa;Hostelería;2019-09-06
+CL079;Floristeria Bona Vista, SL;B-90010686;Jordi Ficticiao Serra;jordi.cl079@example.com;+34977404985;43500;Tortosa;Salud;2024-10-16
+CL080;Hotel El Full, SL;b90010823;Marta Ficticia Vidal;marta.cl080@example.com;977.42.68.14;43800;Valls;Educación;2024-04-21

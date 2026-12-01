@@ -1,0 +1,84 @@
+﻿id;alumno;email;telefono;curso;municipio;fecha_inscripcion;importe;pagado
+A074;Alumno/a 074;alumno074@example.com;+34 685017167;Atención telefónica;TGN;5 de octubre;90,00 €;SI
+A032;Alumno/a 032;alumno032@example.com;613-135-594;ARCHIVO DIGITAL;Reus;30/09/2026;75€;yes
+A035;Alumno/a 035;alumno035@example.com;694 96 07 01;Comunicación escrita;SALOU;14-10-26;90€;SI
+A057;Alumno/a 057;alumno057@example.com;696 91 20 96;ARCHIVO DIGITAL;Cambrils;09/10/2026;75;Sí
+A002;Alumno/a 002;alumno002@example.com;698747837;Comunicacion escrita;Reus;21-09-26;90.0;yes
+A073;Alumno/a 073;alumno073@example.com;618057276;Excel intermedio;Salou;2026-10-13;150€;
+;;;;;;;;
+A036;Alumno/a 036;alumno036@example.com;694 26 96 94;Ofimática Básica;Vendrell;2026-09-02;120€;yes
+A065;Alumno/a 065;alumno065@example.com;630-720-337;Comunicacion escrita;valls;28-09-26;90.0;no
+A021;Alumno/a 021;alumno021@example.com;667 19 33 90;Comunicacion escrita; Reus;30-10-26;90;yes
+A018;Alumno/a 018;alumno018@example.com;641 57 14 16;Ofimática Básica;Tarragona ;13/09/2026;120.0;yes
+A049;Alumno/a 049;alumno049@example.com;657-945-702;ARCHIVO DIGITAL;Cambrils;7 de octubre;75;yes
+A050;Alumno/a 050;alumno050@example.com;691-329-384;Excel intermedio;Reus;2026-09-02;150.0;N
+A048;Alumno/a 048;alumno048@example.com;631-771-545;ARCHIVO DIGITAL;TGN;2026-09-25;75€;Sí
+A043;Alumno/a 043;alumno043@example.com;660035545;Atención telefónica;TARRAGONA;09-10-26;90.0;SI
+A037;Alumno/a 037;alumno037@example.com;678 26 58 54;Excel Intermedio;TARRAGONA;29/09/2026;150€;yes
+A025;Alumno/a 025;alumno025@example.com;+34 682767058;Archivo digital;Cambrils;03/09/2026;75;yes
+;;;;;;;;
+A031;Alumno/a 031;alumno031@example.com;613814081;Atención telefónica; Reus;09-11-26;90.0;No
+A067;Alumno/a 067;alumno067@example.com;645763098;ARCHIVO DIGITAL;tarragona;11 de octubre;75€;N
+A029;Alumno/a 029;alumno029@example.com;665-740-367;Comunicación escrita; Reus;16-10-26;90€;No
+A063;Alumno/a 063;alumno063@example.com;+34 636371862;excel;SALOU;23 de septiembre;150,00 €;no
+A042;Alumno/a 042;alumno042@example.com;664804706;Ofimática básica;Salou;6 de noviembre;120€;si
+A061;Alumno/a 061;alumno061@example.com;632-594-416;ARCHIVO DIGITAL;el vendrell;29-09-26;75€;S
+A028;Alumno/a 028;alumno028@example.com;613 86 46 88;Comunicacion escrita;SALOU;09-10-26;90€;No
+A014;Alumno/a 014;alumno014@example.com;657 81 55 18;ofimatica basica;Vendrell;8 de septiembre;120,00 €;yes
+A063;Alumno/a 063;alumno063@example.com;+34 636371862;excel;SALOU;23 de septiembre;150,00 €;no
+A066;Alumno/a 066;alumno066@example.com;667 88 75 14;Comunicación escrita;Vendrell;2026-09-17;90.0;S
+A039;Alumno/a 039;alumno039@example.com;658 19 87 79;ARCHIVO DIGITAL;Reus;18/10/2026;75€;N
+A024;Alumno/a 024;alumno024@example.com;649-854-883;Archivo digital;SALOU;16-09-26;75€;No
+A019;Alumno/a 019;alumno019@example.com;685 32 00 70;Archivo digital;TGN;13 de septiembre;75€;SI
+A006;Alumno/a 006;alumno006@example.com;+34 653726695;ARCHIVO DIGITAL;Valls;23-09-26;75.0;N
+A064;Alumno/a 064;alumno064@example.com;656-990-221;Atencion telefonica;El Vendrell;2026-10-15;90.0;no
+A052;Alumno/a 052;alumno052@example.com;+34 629427424;Atención telefónica;Salou;9 de noviembre;90,00 €;si
+A023;Alumno/a 023;alumno023@example.com;613-176-036;Archivo digital;Tarragona ;26-10-26;75,00 €;S
+A015;Alumno/a 015;alumno015@example.com;647149597;Ofimática Básica;Cambrils;2026-10-11;120,00 €;Sí
+A046;Alumno/a 046;alumno046@example.com;+34 678284809;Comunicacion escrita;Cambrils;2026-09-21;90;yes
+A059;Alumno/a 059;alumno059@example.com;688559672;ARCHIVO DIGITAL;El Vendrell;29/10/2026;75€;Sí
+A051;Alumno/a 051;alumno051@example.com;+34 632935827;Excel Intermedio;Salou;08/11/2026;150;Sí
+A025;Alumno/a 025;alumno025@example.com;+34 682767058;Archivo digital;Cambrils;03/09/2026;75;yes
+A041;Alumno/a 041;alumno041@example.com;630639953;Atención telefónica;Reus;23-10-26;90,00 €;no
+A038;Alumno/a 038;ALUMNO038@EXAMPLE.COM;641-207-329;Excel intermedio;El Vendrell;17 de octubre;150€;yes
+A010;Alumno/a 010;alumno010@example.com;657-204-606;ofimatica basica;SALOU;21/09/2026;120.0;SI
+A001;Alumno/a 001;alumno001@example.com;627332847;Atención telefónica;valls;03/09/2026;90,00 €;SI
+A011;Alumno/a 011;alumno011@example.com;+34 684598180;Ofimática básica;Cambrills;06/10/2026;120,00 €;yes
+A060;Alumno/a 060;alumno060@example.com;+34 676412650;ofimatica basica;TARRAGONA;12/09/2026;120€;S
+A068;Alumno/a 068;alumno068@example.com;694 13 79 81;ARCHIVO DIGITAL; Reus;09-11-26;75€;yes
+A054;Alumno/a 054;alumno054@example.com;650620832;ARCHIVO DIGITAL;TGN;18-10-26;75;SI
+A024;Alumno/a 024;alumno024@example.com;649-854-883;Archivo digital;SALOU;16-09-26;75€;No
+A033;Alumno/a 033;alumno033@example.com;666086873;Archivo digital;Cambrils;01-11-26;75,00 €;Sí
+A034;Alumno/a 034;alumno034@example.com;634065539;ARCHIVO DIGITAL;Reus;12/09/2026;75;yes
+A045;Alumno/a 045;ALUMNO045@EXAMPLE.COM;662784615;Comunicación escrita;SALOU;2026-09-06;90€;N
+A071;Alumno/a 071;alumno071@example.com;654 18 04 36;Excel intermedio;Tarragona;2026-11-10;150,00 €;
+A005;Alumno/a 005;alumno005@example.com;676-787-065;Atención telefónica;Salou;30/10/2026;90.0;No
+A040;Alumno/a 040;alumno040@example.com;+34 687924088;Excel Intermedio;Cambrills;31 de octubre;150;yes
+A027;Alumno/a 027;alumno027@example.com;615-008-835;Comunicacion escrita;tarragona;16-09-26;90.0;Sí
+A070;Alumno/a 070;alumno070@example.com;694-985-580;ARCHIVO DIGITAL;SALOU;29-10-26;75,00 €;N
+A026;Alumno/a 026;ALUMNO026@EXAMPLE.COM;625 11 25 94;Atención telefónica;Cambrils;2026-09-08;90€;S
+A004;Alumno/a 004;alumno004@example.com;635-125-395;Ofimática Básica;Valls;10-10-26;120;yes
+A007;Alumno/a 007;alumno007@example.com;680423899;Excel Intermedio;TARRAGONA;07-11-26;150.0;S
+A047;Alumno/a 047;alumno047@example.com;654 77 63 68;ofimatica basica;reus;20/10/2026;120,00 €;S
+A022;Alumno/a 022;alumno022@example.com;662 21 70 45;ARCHIVO DIGITAL;Cambrils;3 de octubre;75,00 €;si
+A071;Alumno/a 071;alumno071@example.com;654 18 04 36;Excel intermedio;Tarragona;2026-11-10;150,00 €;
+A056;Alumno/a 056;alumno056@example.com;619815488;ARCHIVO DIGITAL;Valls;2026-09-14;75€;no
+A008;Alumno/a 008;alumno008@example.com;610 65 84 49;ofimatica basica;reus;30-09-26;120€;SI
+A062;Alumno/a 062;alumno062@example.com;653 31 12 04;Excel intermedio;Cambrills;13/10/2026;150;no
+A014;Alumno/a 014;alumno014@example.com;657 81 55 18;ofimatica basica;Vendrell;8 de septiembre;120,00 €;yes
+A009;Alumno/a 009;alumno009@example.com;664761163;Excel Intermedio;el vendrell;13-10-26;150,00 €;S
+A072;Alumno/a 072;alumno072@example.com;+34 694957985;Archivo digital;Tarragona ;3 de noviembre;75,00 €;Sí
+A075;Alumno/a 075;ALUMNO075@EXAMPLE.COM;673-879-958;Atención telefónica;Salou;24-10-26;90,00 €;
+A003;Alumno/a 003;alumno003@example.com;681 53 95 13;Excel intermedio;Salou;2026-10-25;150.0;
+A044;Alumno/a 044;alumno044@example.com;612463223;Atención telefónica;EL VENDRELL;13/09/2026;90€;SI
+A017;Alumno/a 017;alumno017@example.com;644 49 95 97;Ofimática Básica;tarragona;23/10/2026;120,00 €;
+A053;Alumno/a 053;alumno053@example.com;699617544;Ofimática básica;Tarragona;05/11/2026;120€;S
+A069;Alumno/a 069;alumno069@example.com;685 33 64 01;Atencion telefonica;SALOU;19-09-26;90€;Sí
+A013;Alumno/a 013;alumno013@example.com;668-526-026;Ofimática Básica;Salou;2026-09-13;120.0;si
+A058;Alumno/a 058;alumno058@example.com;626232107;Archivo digital;valls;3 de noviembre;75.0;S
+A055;Alumno/a 055;ALUMNO055@EXAMPLE.COM;+34 626981826;Comunicación escrita;reus;02-10-26;90,00 €;yes
+A020;Alumno/a 020;alumno020@example.com;664249537;ARCHIVO DIGITAL;Valls;05/09/2026;75;SI
+A030;Alumno/a 030;alumno030@example.com;698931731;excel; Reus;24-10-26;150.0;S
+A044;Alumno/a 044;alumno044@example.com;612463223;Atención telefónica;El Vendrell;13/09/2026;90€;SI
+A012;Alumno/a 012;alumno012@example.com;699-967-131;Comunicación escrita;SALOU;2026-10-05;90;si
+A016;Alumno/a 016;alumno016@example.com;+34 645011808;Archivo digital;SALOU;2026-09-21;75.0;si

@@ -1,0 +1,14 @@
+CONVOCATORIA · Jornada «Digitalización de la oficina» (evento ficticio)
+Fecha: jueves 11/12/2026 · 9:30-13:30 · Aula Magna, C/ de l'Exemple, 12, Tarragona
+
+Reglas del correo (una versión por participante):
+- Idioma: el de la columna Idioma (Castellano / Català).
+- Estado «Confirmado» → correo de convocatoria con fecha, hora, lugar y taller elegido.
+- Estado «Lista de espera» → correo informando de que está en lista de espera y que se le avisará antes del 5/12.
+- Estado «Cancelado» → no se envía nada.
+- Pago «Pendiente» → añadir un párrafo: abonar 30 € antes del 4/12 por transferencia (ver datos en la web).
+- Pago «Exento» o «Pagado» → no mencionar el pago.
+- «Necesita certificado = Sí» → añadir: el certificado se enviará por correo en los 10 días siguientes a la jornada.
+- «Consentimiento comunicaciones = No» → NO enviar.
+- Asunto: «Convocatoria jornada Digitalización · 11/12» / «Convocatòria jornada Digitalització · 11/12» (lista de espera: «Lista de espera…» / «Llista d'espera…»).
+- Firma: Coordinación de formación · Tàrraco Serveis d'Oficina · 977 000 000
